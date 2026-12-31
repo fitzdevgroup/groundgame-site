@@ -1,1 +1,9 @@
 .DS_Store
+node_modules/
+.next/
+out/
+.agents/
+.claude/
+skills-lock.json
+tsconfig.tsbuildinfo
+next-env.d.ts
