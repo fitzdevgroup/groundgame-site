@@ -1,0 +1,58 @@
+{
+    "version": "2026-12",
+    "currency": "USD",
+    "custom_above": 150000,
+    "modules": {
+        "legislative": "Legislative",
+        "pipeline": "Pipeline",
+        "volunteers": "Volunteers",
+        "cope": "PAC"
+    },
+    "tiers": [
+        {
+            "key": "starter",
+            "label": "Starter",
+            "max_employees": 2500,
+            "prices": {
+                "legislative": 150000,
+                "pipeline": 50000,
+                "volunteers": 75000,
+                "cope": 100000
+            }
+        },
+        {
+            "key": "local",
+            "label": "Local",
+            "max_employees": 10000,
+            "prices": {
+                "legislative": 350000,
+                "pipeline": 125000,
+                "volunteers": 175000,
+                "cope": 250000
+            }
+        },
+        {
+            "key": "standard",
+            "label": "Standard",
+            "max_employees": 50000,
+            "prices": {
+                "legislative": 700000,
+                "pipeline": 250000,
+                "volunteers": 350000,
+                "cope": 400000
+            }
+        },
+        {
+            "key": "enterprise",
+            "label": "Enterprise",
+            "max_employees": 150000,
+            "prices": {
+                "legislative": 1200000,
+                "pipeline": 450000,
+                "volunteers": 600000,
+                "cope": 750000
+            }
+        }
+    ],
+    "extra_organization": 100000
+}

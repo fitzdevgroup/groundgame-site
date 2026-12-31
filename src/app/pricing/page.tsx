@@ -1,4 +1,4 @@
-import PricingConfigurator from '@/components/pricing/PricingConfigurator';
+import PriceCalculator from '@/components/pricing/PriceCalculator';
 import PricingFaq from '@/components/pricing/PricingFaq';
 
 const PLATFORM_INCLUDES = [
@@ -27,8 +27,8 @@ export default function PricingPage() {
             Plans that fit how you actually work.
           </h1>
           <p className="text-[17px] text-text-2 leading-[1.7] max-w-[560px]">
-            Answer a few questions about your operation. We'll recommend the modules that make
-            sense and show you what they cost.
+            Tell us how many people you represent and which modules you need. The price
+            updates as you choose.
           </p>
         </div>
       </div>
@@ -37,17 +37,15 @@ export default function PricingPage() {
         {/* Orienting content */}
         <div className="pt-10 pb-8 border-b border-rule-2">
           <p className="text-[15px] text-text-2 leading-[1.75] max-w-[620px]">
-            GroundGame is priced by module. Every plan includes Volunteers as the core, and you
-            add Legislative, Pipeline, and PAC based on what your operation actually does.
-            Pricing scales with organization size.
+            GroundGame is priced by module and by the number of employees your organization
+            represents. Pick only the modules your operation uses. The platform itself, with the
+            people directory, search, permissions and audit trail, comes with whichever you pick.
           </p>
         </div>
 
         {/* Configurator */}
         <div className="py-12">
-          <div className="max-w-[700px]">
-            <PricingConfigurator />
-          </div>
+          <PriceCalculator />
         </div>
 
         {/* What every plan includes */}
