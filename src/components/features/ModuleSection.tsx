@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import AppScreen from '@/components/AppScreen';
 
 interface Feature {
   name: string;
@@ -15,8 +15,7 @@ interface ModuleSectionProps {
   features: ReadonlyArray<Feature>;
   layout: 'stacked' | 'split';
   isLast?: boolean;
-  screenshot?: string;
-  screenshotAlt?: string;
+  screenshots?: ReadonlyArray<{ name: string; alt: string }>;
 }
 
 function FeatureItem({
@@ -63,8 +62,7 @@ export default function ModuleSection({
   features,
   layout,
   isLast,
-  screenshot,
-  screenshotAlt,
+  screenshots,
 }: ModuleSectionProps) {
   const sectionClass = [
     'pt-24 pb-20',
@@ -101,16 +99,16 @@ export default function ModuleSection({
     </div>
   );
 
-  const screenshotEl = screenshot ? (
-    <div className="mt-12 rounded-[10px] overflow-hidden border border-rule-2 shadow-sm">
-      <Image
-        src={screenshot}
-        alt={screenshotAlt ?? ''}
-        width={1440}
-        height={900}
-        loading="lazy"
-        className="w-full h-auto block"
-      />
+  const screenshotEl = screenshots && screenshots.length > 0 ? (
+    <div className="mt-12 space-y-6">
+      <AppScreen name={screenshots[0].name} alt={screenshots[0].alt} />
+      {screenshots.length > 1 && (
+        <div className={`grid grid-cols-1 gap-6 ${screenshots.length > 2 ? 'md:grid-cols-2' : ''}`}>
+          {screenshots.slice(1).map((sh) => (
+            <AppScreen key={sh.name} name={sh.name} alt={sh.alt} sizes={screenshots.length > 2 ? '(min-width: 768px) 560px, 100vw' : undefined} />
+          ))}
+        </div>
+      )}
     </div>
   ) : null;
 

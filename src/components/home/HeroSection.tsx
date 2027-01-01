@@ -1,10 +1,10 @@
 import EarlyAccessForm from '@/components/EarlyAccessForm';
 
 const MODULE_DOTS = [
-  { color: '#7C3AED', label: 'Legislative Engagement' },
-  { color: '#D97706', label: 'Political Pipeline' },
-  { color: '#2563EB', label: 'Volunteer Campaigns' },
-  { color: '#059669', label: 'PAC Administration' },
+  { color: '#A9B9E4', label: 'Legislative engagement' },
+  { color: '#8ED0C8', label: 'Political pipeline' },
+  { color: '#C8AEDC', label: 'Volunteer campaigns' },
+  { color: '#E6A2BC', label: 'PAC administration' },
 ];
 
 export default function HeroSection() {
@@ -34,8 +34,7 @@ export default function HeroSection() {
             <strong className="text-white/85 font-medium">
               Legislative engagement, PAC administration, candidate pipeline,
               and volunteer coordination
-            </strong>{' '}
-            — in one platform that understands how political departments
+            </strong>, in one platform that understands how political departments
             actually work.
           </p>
 
@@ -55,7 +54,7 @@ export default function HeroSection() {
         {/* Right: form card */}
         <div id="request" className="bg-paper rounded-2xl px-8 py-9">
           <div className="text-[11px] font-medium tracking-[0.8px] uppercase text-text-3 mb-2">
-            Request Early Access
+            Request early access
           </div>
           <h2 className="font-display text-[26px] font-normal leading-[1.15] text-text mb-2">
             Join the beta.

@@ -1,7 +1,7 @@
 const SPECS = [
   {
     title: 'Multi-tenant data isolation',
-    text: "Every organization's data is completely isolated. Your legislator relationships, PAC records, and candidate pipeline are never visible to another org — not even your parent organization unless you grant access.",
+    text: "Every organization's data is completely isolated. Your legislator relationships, PAC records, and candidate pipeline are never visible to another org, not even your parent organization unless you grant access.",
   },
   {
     title: 'Parent org hierarchy',
@@ -21,7 +21,7 @@ const SPECS = [
   },
   {
     title: 'Full audit trail',
-    text: 'Every PAC contribution decision, committee vote, and financial action is logged with timestamp, user, and IP. When your attorney asks for documentation, it\'s already there. Platform administrators can impersonate any user for support — with mandatory reason logging and automatic 2-hour session expiry.',
+    text: 'Every PAC contribution decision, committee vote, and financial action is logged with timestamp, user, and IP. When your attorney asks for documentation, it\'s already there. Platform administrators can impersonate any user for support, with mandatory reason logging and automatic 2-hour session expiry.',
   },
 ];
 

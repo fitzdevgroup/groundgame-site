@@ -2,7 +2,7 @@ const PAIN_ITEMS = [
   {
     color: 'bg-leg',
     q: 'Where does your legislator relationship data actually live?',
-    a: 'Stance history, visit logs, staff contact notes — scattered across personal spreadsheets, email threads, and the institutional memory of whoever\'s been in the job longest. When that person leaves, it goes with them.',
+    a: 'Stance history, visit logs, staff contact notes, scattered across personal spreadsheets, email threads, and the institutional memory of whoever\'s been in the job longest. When that person leaves, it goes with them.',
   },
   {
     color: 'bg-pac',
@@ -12,7 +12,7 @@ const PAIN_ITEMS = [
   {
     color: 'bg-pipe',
     q: 'What happens to your pipeline when a candidate wins?',
-    a: "Years of cultivation work — meetings logged, relationships built, assessments written — lives in a spreadsheet that doesn't talk to your legislative tracking system. Starting over every cycle costs you.",
+    a: "Years of cultivation work, meetings logged, relationships built, assessments written, lives in a spreadsheet that doesn't talk to your legislative tracking system. Starting over every cycle costs you.",
   },
 ];
 
@@ -31,7 +31,7 @@ export default function PainSection() {
         than your tools.
       </h2>
       <p className="text-[16px] text-text-2 leading-[1.7] max-w-[540px] mb-14">
-        Unions have been running serious political operations for decades — but
+        Unions have been running serious political operations for decades, but
         the software catching up to that work has mostly been built for
         campaigns or corporations, not for the way unions actually operate.
       </p>

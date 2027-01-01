@@ -219,7 +219,7 @@ export default function EarlyAccessForm({ variant = 'light' }: EarlyAccessFormPr
         )}
 
         <button type="submit" disabled={submitting} className={submitClass}>
-          {submitting ? 'Submitting…' : 'Request Early Access →'}
+          {submitting ? 'Submitting…' : 'Request early access →'}
         </button>
       </form>
 

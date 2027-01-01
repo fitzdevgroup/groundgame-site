@@ -42,6 +42,16 @@ export const categories: Category[] = [
         title: 'Inviting Team Members',
         summary: 'How admins invite users, assign roles, and manage pending invitations.',
       },
+      {
+        slug: 'setting-up-your-organization',
+        title: 'Setting Up Your Organization',
+        summary: 'A first-week checklist for administrators: people, data, approvals and security.',
+      },
+      {
+        slug: 'letting-people-join',
+        title: 'Letting People Join With a Code or Work Email',
+        summary: 'Turn on joining, create a code, verify an email domain and approve requests.',
+      },
     ],
   },
   {

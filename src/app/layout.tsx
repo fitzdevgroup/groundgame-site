@@ -9,9 +9,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'GroundGame — Political Operations for Labor',
+  title: 'GroundGame, Political Operations for Labor',
   description:
-    'The political operations platform built for labor unions. Legislative engagement, PAC administration, candidate pipeline, and volunteer coordination — in one place.',
+    'The political operations platform built for labor unions. Legislative engagement, PAC administration, candidate pipeline, and volunteer coordination, in one place.',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',

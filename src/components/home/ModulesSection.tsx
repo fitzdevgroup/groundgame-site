@@ -2,31 +2,31 @@ const MODULES = [
   {
     variant: 'leg',
     tag: 'Legislative',
-    tagBg: 'bg-[#EDE9FE]',
+    tagBg: 'bg-[#E4EAF8]',
     tagText: 'text-leg',
-    title: 'Legislative Engagement',
-    desc: 'Track every legislator relationship — stance, visits, staff contacts, bill positions — with the reliability intelligence to know who keeps their word.',
+    title: 'Legislative engagement',
+    desc: 'Track every legislator relationship, stance, visits, staff contacts, bill positions, with the reliability intelligence to know who keeps their word.',
     features: [
       'Legislator directory with stance tracking (Strong Ally → Strong Oppose)',
-      'Visit logging with offline support — works from a phone in a capitol hallway',
+      'Visit logging with offline support, works from a phone in a capitol hallway',
       'Bill tracking with legislator positions and reliability scoring',
       'Staff contact management with discussion logging',
-      'Lobby visit reports, legislator report cards — exportable as PDF',
+      'Lobby visit reports, legislator report cards, exportable as PDF',
       'CSV import/export for bulk legislator data management',
     ],
   },
   {
     variant: 'pac',
     tag: 'PAC',
-    tagBg: 'bg-[#D1FAE5]',
+    tagBg: 'bg-[#F8E3EC]',
     tagText: 'text-pac',
-    title: 'PAC Administration',
+    title: 'PAC administration',
     desc: 'The first purpose-built tool for union PAC operations. Structured contribution workflows, secure committee voting, and automated attorney notifications.',
     features: [
       'Candidate CRM with full contribution history',
       'Multi-level approval workflow: submit → review → committee vote → approved',
       'Configurable approval chains with dollar thresholds and custom roles',
-      'Committee members vote via secure token link — no login required',
+      'Committee members vote via secure token link, no login required',
       'Automated attorney notification with full audit trail',
       'Expenditure account management with budget utilization tracking',
       'Board of Directors transaction reports with signature lines',
@@ -35,10 +35,10 @@ const MODULES = [
   {
     variant: 'pipe',
     tag: 'Pipeline',
-    tagBg: 'bg-[#FEF3C7]',
+    tagBg: 'bg-[#DDF1EE]',
     tagText: 'text-pipe',
-    title: 'Political Pipeline',
-    desc: 'Candidate cultivation is a ten-year project. GroundGame gives it a home — from first meeting to election night to their first session as a legislator you\'ve already been tracking.',
+    title: 'Political pipeline',
+    desc: 'Candidate cultivation is a ten-year project. GroundGame gives it a home, from first meeting to election night to their first session as a legislator you\'ve already been tracking.',
     features: [
       'Visual kanban board: On Radar → Cultivating → Candidate → Elected',
       'Cohort management for organized cultivation programs',
@@ -50,15 +50,15 @@ const MODULES = [
   {
     variant: 'vol',
     tag: 'Volunteers',
-    tagBg: 'bg-[#DBEAFE]',
+    tagBg: 'bg-[#EFE6F6]',
     tagText: 'text-vol',
-    title: 'Volunteer Campaigns',
+    title: 'Volunteer campaigns',
     desc: 'From org-branded signup pages to geofenced lobby day check-in. The volunteer experience your members deserve, and the attendance data your political program needs.',
     features: [
       'Campaign management across events and programs',
       'Three event modes: volunteer shifts, general attendance, paid/ticketed',
       'Four check-in methods: geofenced, QR code, staff lookup, walk-in',
-      'Offline check-in — works without internet at lobby day events',
+      'Offline check-in, works without internet at lobby day events',
       'Org-branded public signup pages with your logo and colors',
       'Email outreach with merge fields and templates',
       'Lobby experience auto-populates on member skills record',
@@ -86,7 +86,7 @@ export default function ModulesSection() {
         <p className="text-[16px] text-text-2 leading-[1.7] max-w-[540px]">
           Every module shares a unified People CRM. A member who volunteers at
           a lobby day, gets cultivated as a pipeline prospect, and eventually
-          sits on your PAC committee — that&apos;s one record, not three.
+          sits on your PAC committee, that&apos;s one record, not three.
         </p>
       </div>
 

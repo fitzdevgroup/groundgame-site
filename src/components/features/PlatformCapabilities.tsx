@@ -1,30 +1,30 @@
 const CAPABILITIES = [
   {
-    title: 'Unified People CRM',
+    title: 'Unified people CRM',
     text: "One person record across all modules. A member who volunteers, gets cultivated as a prospect, and sits on your PAC committee: one record, not three.",
   },
   {
-    title: 'Global Search',
+    title: 'Global search',
     text: "Press Cmd+K to search across people, legislators, prospects, candidates, and events. Find anything in your political program instantly.",
   },
   {
-    title: 'CSV Import & Export',
+    title: 'CSV import and export',
     text: "Bulk import legislators, prospects, candidates, and volunteers from CSV. Download template files with field reference guides. Export any list with active filters.",
   },
   {
-    title: 'Role-Based Permissions',
-    text: "Five roles from Admin to Read Only with 50+ granular permission keys. Read-only users see everything, change nothing. PAC committee members see only their votes.",
+    title: 'Role-based permissions',
+    text: "Four roles from Administrator to Read only with 50+ granular permission keys. Read-only users see everything, change nothing. PAC committee members see only their votes.",
   },
   {
-    title: 'PDF Reports',
+    title: 'PDF reports',
     text: "Professional reports exportable as PDF: lobby visit reports, legislator report cards, PAC financial dashboards, and board transaction reports.",
   },
   {
-    title: 'Offline-First Field Tools',
+    title: 'Offline-first field tools',
     text: "Progressive Web App support. Install on any phone. Visit logging and event check-in work without internet and sync when you reconnect.",
   },
   {
-    title: 'Multi-Tenant Architecture',
+    title: 'Multi-tenant architecture',
     text: "Every organization's data is completely isolated. Parent organizations can have read access across locals without shared passwords.",
   },
   {

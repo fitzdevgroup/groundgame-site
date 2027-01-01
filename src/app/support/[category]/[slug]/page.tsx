@@ -61,8 +61,8 @@ const CONTENT: Record<string, Record<string, ReactNode>> = {
         </Intro>
         <Steps>
           <Step n={1} title="Check your email for an invite from GroundGame.">
-            Accounts are not created through a public signup page. An admin at your organization
-            sends the invite from within GroundGame. The email comes from no-reply@groundgameops.com.
+            Accounts are not created through an open signup page. An admin at your organization
+            sends the invite from within GroundGame, or turns on joining with a code or work email. The email comes from no-reply@groundgameops.com.
           </Step>
           <Step n={2} title="Click the activation link in the email.">
             The link takes you to the account setup page. It is tied to your email address and
@@ -230,6 +230,91 @@ const CONTENT: Record<string, Record<string, ReactNode>> = {
   },
 
   'legislative': {
+    'setting-up-your-organization': (
+      <>
+        <Intro>
+          This checklist is for the administrator of a new GroundGame organization. Most of it takes
+          minutes, and you can do the steps in any order.
+        </Intro>
+        <Steps>
+          <Step n={1} title="Sign in and look around.">
+            Your account is created when GroundGame sets up your organization. Use the invitation email
+            to choose a password, then open the dashboard. You see a card for each module your
+            organization has.
+          </Step>
+          <Step n={2} title="Turn on two-step sign-in for yourself, then require it for administrators.">
+            Open your account settings and add an authenticator app. Then, in organization settings, you
+            can require two-step sign-in for administrators. Administrators can see the most data, so
+            this is the one security setting we suggest switching on first.
+          </Step>
+          <Step n={3} title="Invite your team and choose roles.">
+            Go to Settings &gt; Users and choose Invite user. The four roles are administrator,
+            political staff, PAC committee member and read only. To add many people without inviting
+            each one, see the article on letting people join.
+          </Step>
+          <Step n={4} title="Bring in your data.">
+            Import legislators, prospects, candidates, volunteers and staff contacts from a CSV. Download
+            the template for each first so the columns match, and fix any rows the import flags.
+          </Step>
+          <Step n={5} title="Set up PAC approvals if you use the PAC module.">
+            Define who approves contributions and at what dollar amounts. Until this is done, requests
+            have no chain to follow. The committee votes on a secure link and does not need an account.
+          </Step>
+          <Step n={6} title="Try it on your phone.">
+            Add GroundGame to your home screen, open an event while you have signal, and try logging a
+            visit or check-in with airplane mode on. It syncs when you reconnect.
+          </Step>
+        </Steps>
+        <Tip>
+          Log your first real visit early. Seeing one complete record with a legislator, staff and a
+          stance change makes the rest of the setup easier to picture.
+        </Tip>
+      </>
+    ),
+
+    'letting-people-join': (
+      <>
+        <Intro>
+          Administrators can let people ask to join without sending each one an invitation. They can use a
+          code you share, or their work email address.
+        </Intro>
+        <Steps>
+          <Step n={1} title="Open Settings, Users, then Joining.">
+            Only administrators see this page. Joining is off until you turn it on.
+          </Step>
+          <Step n={2} title="Choose how people join.">
+            Pick &quot;Ask me to approve each person&quot; to review every request, or &quot;Let them in
+            automatically&quot; to give a fixed role to anyone who confirms their email. Automatic joining
+            can only give political staff or read only access, never administrator or PAC committee.
+          </Step>
+          <Step n={3} title="Create a code.">
+            Choose Create code. You can set how many days it works and how many times it can be used. Share
+            it with your members. Replacing the code makes the old one stop working.
+          </Step>
+          <Step n={4} title="Or verify your email domain.">
+            Add your domain, for example yourlocal.org. GroundGame shows a TXT record name and value. Add
+            that record in your domain&apos;s DNS settings, then choose Check now. DNS changes can take a few
+            hours. Once the domain is verified, people with that email address can ask to join without a
+            code. Shared providers such as Gmail cannot be used, and only one organization at a time can
+            hold a domain.
+          </Step>
+          <Step n={5} title="Tell people where to go.">
+            People open the join page on your GroundGame address, enter the code (or leave it blank to use
+            their work email), their name and a password, and choose Send confirmation email.
+          </Step>
+          <Step n={6} title="Approve requests.">
+            After someone confirms their email, a request appears under &quot;Waiting for you&quot;. Choose
+            a role and Approve, or Decline. Administrators are notified when a request arrives.
+          </Step>
+        </Steps>
+        <Note>
+          The page always answers the same way, whether or not a code or domain matched, so nobody can use
+          it to find out which codes or domains exist. If a person already has a GroundGame login with the
+          same email, approving them adds your organization to it and keeps their password.
+        </Note>
+      </>
+    ),
+
     'adding-legislators': (
       <>
         <Intro>

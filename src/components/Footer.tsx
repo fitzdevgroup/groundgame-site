@@ -29,6 +29,12 @@ export default function Footer() {
             Features
           </Link>
           <Link
+            href="/security"
+            className="text-[12px] text-[#8A95A5] no-underline transition-colors duration-150 hover:text-[#C4CCD6]"
+          >
+            Security
+          </Link>
+          <Link
             href="/pricing"
             className="text-[12px] text-[#8A95A5] no-underline transition-colors duration-150 hover:text-[#C4CCD6]"
           >
