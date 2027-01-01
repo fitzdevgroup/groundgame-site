@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import PriceCalculator from '@/components/pricing/PriceCalculator';
 import PricingFaq from '@/components/pricing/PricingFaq';
+
+export const metadata: Metadata = {
+  title: 'Pricing',
+  description: 'Annual pricing by module and number of represented employees, with a calculator. Founding member pricing available.',
+};
 
 const PLATFORM_INCLUDES = [
   'Unified people CRM',

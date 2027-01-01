@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import ContactForm from '@/components/contact/ContactForm';
 import ContactFaq from '@/components/contact/ContactFaq';
+
+export const metadata: Metadata = {
+  title: 'Contact',
+  description: 'Request access or ask a question about GroundGame.',
+};
 
 export default function ContactPage() {
   return (

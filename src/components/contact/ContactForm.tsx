@@ -57,6 +57,12 @@ export default function ContactForm() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    // Hidden trap field: people never see it, simple bots tick it. Pretend it worked and send nothing.
+    const trap = (e.currentTarget as HTMLFormElement).elements.namedItem('botcheck') as HTMLInputElement | null;
+    if (trap?.checked) {
+      setSubmitted(true);
+      return;
+    }
     setSubmitting(true);
     setError(false);
 

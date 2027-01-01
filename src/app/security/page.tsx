@@ -4,7 +4,7 @@ import PageHero from '@/components/pages/PageHero';
 import TopicGrid from '@/components/pages/TopicGrid';
 
 export const metadata: Metadata = {
-  title: 'Security and data separation | GroundGame',
+  title: 'Security and data separation',
   description: 'How GroundGame keeps each organization\'s political data separate, who can see what, and how sign-in is protected.',
 };
 

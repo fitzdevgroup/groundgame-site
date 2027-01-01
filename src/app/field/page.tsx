@@ -5,7 +5,7 @@ import TopicGrid from '@/components/pages/TopicGrid';
 import { PhoneScreen } from '@/components/AppScreen';
 
 export const metadata: Metadata = {
-  title: 'Field and offline use | GroundGame',
+  title: 'Field and offline use',
   description: 'Log visits, check people in and approve requests from a phone, even with no signal.',
 };
 

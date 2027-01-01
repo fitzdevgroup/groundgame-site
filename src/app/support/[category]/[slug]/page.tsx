@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { notFound } from 'next/navigation';
@@ -1771,12 +1772,22 @@ function getRelatedArticles(categorySlug: string, articleSlug: string) {
   return results;
 }
 
-export default function ArticlePage({
+export async function generateMetadata({
   params,
 }: {
-  params: { category: string; slug: string };
+  params: Promise<{ category: string; slug: string }>;
+}): Promise<Metadata> {
+  const { category: categorySlug, slug } = await params;
+  const article = getCategoryBySlug(categorySlug)?.articles.find((a) => a.slug === slug);
+  return article ? { title: `${article.title} (Help)`, description: article.summary } : {};
+}
+
+export default async function ArticlePage({
+  params,
+}: {
+  params: Promise<{ category: string; slug: string }>;
 }) {
-  const { category: categorySlug, slug } = params;
+  const { category: categorySlug, slug } = await params;
 
   const category = getCategoryBySlug(categorySlug);
   if (!category) notFound();

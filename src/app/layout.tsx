@@ -9,7 +9,15 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'GroundGame, Political Operations for Labor',
+  metadataBase: new URL('https://groundgameops.com'),
+  title: { default: 'GroundGame, Political Operations for Labor', template: '%s | GroundGame' },
+  openGraph: {
+    type: 'website',
+    siteName: 'GroundGame',
+    title: 'GroundGame, Political Operations for Labor',
+    description: 'Legislative engagement, PAC administration, candidate pipeline and volunteer coordination in one place.',
+  },
+  twitter: { card: 'summary' },
   description:
     'The political operations platform built for labor unions. Legislative engagement, PAC administration, candidate pipeline, and volunteer coordination, in one place.',
   appleWebApp: {

@@ -1,6 +1,12 @@
+import type { Metadata } from 'next';
 import FeaturesHero from '@/components/features/FeaturesHero';
 import ModuleSection from '@/components/features/ModuleSection';
 import PlatformCapabilities from '@/components/features/PlatformCapabilities';
+
+export const metadata: Metadata = {
+  title: 'Features',
+  description: 'Legislative engagement, PAC administration, candidate pipeline and volunteer coordination for labor unions.',
+};
 
 const LEGISLATIVE = {
   tag: 'Legislative',

@@ -1,6 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import SupportSearch from '@/components/support/SupportSearch';
 import { categories } from '@/data/support';
+
+export const metadata: Metadata = {
+  title: 'Help center',
+  description: 'Guides for getting started, each module, imports and administration.',
+};
 
 export default function SupportPage() {
   return (

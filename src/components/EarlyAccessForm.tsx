@@ -38,6 +38,12 @@ export default function EarlyAccessForm({ variant = 'light' }: EarlyAccessFormPr
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    // Hidden trap field: people never see it, simple bots tick it. Pretend it worked and send nothing.
+    const trap = (e.currentTarget as HTMLFormElement).elements.namedItem('botcheck') as HTMLInputElement | null;
+    if (trap?.checked) {
+      setSubmitted(true);
+      return;
+    }
     setSubmitting(true);
     setError(false);
 
@@ -131,6 +137,7 @@ export default function EarlyAccessForm({ variant = 'light' }: EarlyAccessFormPr
   return (
     <>
       <form onSubmit={handleSubmit}>
+        <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" style={{ display: 'none' }} />
         <div className="grid grid-cols-2 gap-[10px] mb-[14px]">
           <div>
             <label htmlFor={`${uid}-first-name`} className={labelClass}>First Name</label>
